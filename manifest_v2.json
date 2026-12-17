@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "979849574218",
+    "restype": "watchface",
+    "name": "赤刻",
+    "description": "以纯黑背景搭配鲜红数字，用粗体字形呈现两行时间。顶部五格电量条直观展示剩余电量，下方保留四位月日与中文星期，让日常所需清晰可见。AOD 息屏页保留原时间布局，以暗红色空心数字显示小时与分钟。",
+    "preview": [
+      "media/06_runtime_800x800.gif",
+      "media/04_detail_1200x800.png",
+      "media/05_wrist_1200x1200.webp"
+    ],
+    "icon": "media/02_icon_192x192.png",
+    "cover": "media/01_cover_1200x800.png",
+    "author": [
+      {
+        "name": "jiubao",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/20261216_BlackAndRed.face",
+      "versionCode": 0
+    },
+    "xmb11": {
+      "version": "0.0.0",
+      "file_name": "downloads/20261216_BlackAndRed.face",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
